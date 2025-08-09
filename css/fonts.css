@@ -1,0 +1,35 @@
+@font-face {
+    font-family: 'fraunces';
+    src: url(../fonts/Fraunces_72pt-Bold.ttf);
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'fraunces';
+    src: url(../fonts/Fraunces_72pt-SemiBold.ttf);
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: 'fraunces';
+    src: url(../fonts/Fraunces_72pt-Regular.ttf);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'inter';
+    src: url(../fonts/Inter_28pt-Bold.ttf);
+    font-weight: 700;
+}@font-face {
+    font-family: 'inter';
+    src: url(../fonts/Inter_28pt-SemiBold.ttf);
+    font-weight: 600;
+}@font-face {
+    font-family: 'inter';
+    src: url(../fonts/Inter_28pt-Medium.ttf);
+    font-weight: 500;
+}@font-face {
+    font-family: 'inter';
+    src: url(../fonts/Inter_28pt-Regular.ttf);
+    font-weight: 400;
+}
